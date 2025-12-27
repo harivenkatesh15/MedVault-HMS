@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/harivenkatesh15/Hms_Frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/harivenkatesh15/hms_backend.git
